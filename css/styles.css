@@ -2874,6 +2874,7 @@ body.loaded .reveal-hero {
   width: auto;
   max-width: none;
   object-fit: contain;
+  filter: drop-shadow(0 4px 14px rgba(0, 0, 0, 0.5));
   transition: transform var(--transition), filter var(--transition);
 }
 
@@ -2883,11 +2884,13 @@ body.loaded .reveal-hero {
 
 .brand:hover .brand-logo-wide {
   transform: scale(1.04);
+  filter: drop-shadow(0 0 18px rgba(212, 175, 55, 0.35));
 }
 
 .preloader-logo-wrap .preloader-logo-img {
   width: min(260px, 72vw);
   height: auto;
+  filter: drop-shadow(0 0 28px rgba(212, 175, 55, 0.3));
 }
 
 .mobile-brand-logo {
@@ -2901,12 +2904,14 @@ body.loaded .reveal-hero {
   width: auto;
   object-fit: contain;
   flex-shrink: 0;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.45));
 }
 
 .footer-brand-logo {
   height: 82px;
   width: auto;
   object-fit: contain;
+  filter: drop-shadow(0 6px 18px rgba(0, 0, 0, 0.5));
 }
 
 @media (max-width: 680px) {
@@ -2962,6 +2967,7 @@ body.loaded .reveal-hero {
 .hero-stage-logo {
   width: min(440px, 100%);
   height: auto;
+  filter: drop-shadow(0 22px 48px rgba(0, 0, 0, 0.65)) drop-shadow(0 0 36px rgba(212, 175, 55, 0.14));
   transition: transform 0.6s var(--ease-out);
 }
 
